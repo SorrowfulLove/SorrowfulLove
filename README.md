@@ -19,7 +19,8 @@ $\color{#7587A4}{\ 𝗍𝗁𝖾𝗇⠀𝗄𝗂𝗅𝗅⠀𝗆𝖾,⠀𝖻𝗎�
 ──────────────────────────⠀⠀⠀⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 
-<img width="3000" height="1869" alt="1000013604" src="https://github.com/user-attachments/assets/f1fa601c-b18b-42cc-a8e4-679c5b1346c6" />
+<img width="3000" height="1869" alt="1000013606" src="https://github.com/user-attachments/assets/96492ffb-49c7-438e-b7ed-3bfeb10c8bee" />
+
 
 
 
