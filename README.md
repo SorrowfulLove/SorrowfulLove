@@ -17,10 +17,7 @@ $\color{#7587A4}{\ 𝗍𝗁𝖾𝗇⠀𝗄𝗂𝗅𝗅⠀𝗆𝖾,⠀𝖻𝗎�
 
 
 
-$\color{#9C0000}{\ 𝗆𝗒⠀𝗆𝗈𝗈𝗇,⠀𝗆𝗒⠀𝗆𝖺𝗇.⠀{}}$
 
-
-<img width="540" height="240" alt="1000012911" src="https://github.com/user-attachments/assets/5a076286-b41d-4746-a4ba-6b5359f98efb" />
 
 
 </div>
